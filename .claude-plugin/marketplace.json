@@ -1,0 +1,12 @@
+{
+  "name": "proposal-maker-marketplace",
+  "description": "proposal-maker の配布マーケットプレイス",
+  "owner": { "name": "FujiLABO" },
+  "plugins": [
+    {
+      "name": "proposal-maker",
+      "source": ".",
+      "description": "営業の提案資料づくりを、ヒアリングから構成・清書までまとめて手伝ってくれる。"
+    }
+  ]
+}
